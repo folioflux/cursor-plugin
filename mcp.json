@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "folioflux": {
+      "type": "http",
+      "url": "https://www.folioflux.com/api/mcp"
+    }
+  }
+}

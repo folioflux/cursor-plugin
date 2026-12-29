@@ -1,0 +1,15 @@
+{
+  "name": "folioflux",
+  "displayName": "FolioFlux",
+  "version": "1.0.0",
+  "description": "Multi-currency finance workspace built on uploaded bank statements. Ask about cash flow, spending and income by client, with source rows behind every figure.",
+  "author": { "name": "FolioFlux", "email": "hello@folioflux.com" },
+  "homepage": "https://www.folioflux.com/mcp",
+  "repository": "https://github.com/folioflux/cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["folioflux", "finance", "multi-currency", "freelance", "bookkeeping", "bank-statements", "mcp"],
+  "category": "integrations",
+  "tags": ["finance", "mcp", "bookkeeping"],
+  "mcpServers": "./mcp.json"
+}
